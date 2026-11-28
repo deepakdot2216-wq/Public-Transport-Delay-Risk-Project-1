@@ -10,7 +10,7 @@ I have collected the dataset, cleaned it, and trained a Machine Learning model. 
 
 I am using the Bus Breakdown and Delays dataset from NYC Open Data.
 
-Dataset link: https://data.cityofnewyork.us/Transportation/Bus-Breakdown-and-Delays/ez4e-fazm
+**Dataset link:** https://data.cityofnewyork.us/Transportation/Bus-Breakdown-and-Delays/ez4e-fazm
 
 The dataset contains information about bus delays, routes, reasons for delays, boroughs, and the number of students on the bus.
 
@@ -33,10 +33,51 @@ The dataset contains information about bus delays, routes, reasons for delays, b
 - Worked on feature engineering and preparing the data for Machine Learning.
 - Trained a Machine Learning model using Python.
 - Saved the trained model and feature columns for future use.
+- Evaluated the trained model using classification metrics and a confusion matrix.
+
+## Model Evaluation
+
+The trained Machine Learning model was evaluated using Accuracy, Precision, Recall, and F1 Score.
+
+### Evaluation Metrics
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 0.6239 (62.39%) |
+| Precision | 0.6264 (62.64%) |
+| Recall | 0.6350 (63.50%) |
+| F1 Score | 0.6307 (63.07%) |
+
+### Confusion Matrix
+
+The confusion matrix obtained during model evaluation is:
+
+```text
+[[67361 42588]
+ [41046 71406]]
+```
+
+### Confusion Matrix Interpretation
+
+| Metric | Value |
+|---|---:|
+| True Negative (TN) | 67,361 |
+| False Positive (FP) | 42,588 |
+| False Negative (FN) | 41,046 |
+| True Positive (TP) | 71,406 |
+
+- **True Negative:** Correctly predicted negative cases.
+- **False Positive:** Negative cases incorrectly predicted as positive.
+- **False Negative:** Positive cases incorrectly predicted as negative.
+- **True Positive:** Correctly predicted positive cases.
+
+The model achieved an accuracy of 62.39%, indicating moderate predictive performance. Further improvements can be made through feature engineering, hyperparameter tuning, and testing different Machine Learning algorithms.
 
 ## Current Progress
 
-Currently, I have completed the dataset cleaning and model training. I am working on evaluating the model and connecting it with my Streamlit application so that users can enter the required details and get a bus delay risk prediction.
+Currently, I have completed the dataset cleaning and model training. I have also evaluated the model using classification metrics and a confusion matrix.
+
+I am working on evaluating the model further and connecting it with my Streamlit application so that users can enter the required details and get a bus delay risk prediction.
 
 ## Project Files
 
@@ -49,7 +90,7 @@ Currently, I have completed the dataset cleaning and model training. I am workin
 
 ## What I Plan to Do Next
 
-- Check the model performance using accuracy, precision, recall, and F1-score.
+- Improve model performance using suitable techniques.
 - Connect the saved model to the Streamlit application.
 - Create a simple interface for entering inputs and viewing predictions.
 - Add charts to show useful information about bus delays.
@@ -59,4 +100,3 @@ Currently, I have completed the dataset cleaning and model training. I am workin
 ## Future Improvements
 
 In the future, I would like to explore the use of real-time traffic, GPS, and weather information to improve the system.
-
